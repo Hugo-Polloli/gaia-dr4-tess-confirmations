@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Multi-Sector TESS Photometric Confirmation and Characterization of Two Newly Released Gaia DR4 Eclipsing Systems"
+message: "If you use these timings, stacked profiles, or verification scripts, please cite this repository."
+type: software
+authors:
+  - family-names: "Polloli"
+    given-names: "Hugo"
+    orcid: "https://orcid.org/0009-0001-5903-5991"
+repository-code: "https://github.com/Hugo-Polloli/gaia-dr4-tess-confirmations"
+license: MIT
+date-released: "2026-12-06"
+keywords:
+  - "Gaia DR4"
+  - "TESS"
+  - "eclipsing binaries"
+  - "eclipse timing variations"
+  - "hierarchical triples"
+  - "EBLM"
